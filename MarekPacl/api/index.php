@@ -20,7 +20,7 @@ switch ($_SERVER['REQUEST_METHOD']) {
         //{echo chybová hláška}
         // $data = $query->fetchAll();
  
-        // echo json_encode($data);
+        // echo json_encode($data);s
  
         break;
  
